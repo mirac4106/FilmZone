@@ -340,12 +340,33 @@ body {
     }
 
     .featured-desc{
-        overflow: hidden;
-        display: -webkit-box;
-        -webkit-line-clamp: 5;
-        -webkit-box-orient: vertical;
-        max-width: 200px;
-        padding: 0;
+        display: none;
+    }
+}
+
+/* Çok küçük ekranlar için ek ayarlar */
+@media only screen and (max-width: 480px){
+    .featured-content{
+        padding: 20px;
+        height: 60vh;
+    }
+
+    .featured-title{
+        width: 150px;
+    }
+
+    .featured-desc{
+        display: none;
+    }
+
+    .featured-buttons{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .featured-buttons button{
+        width: 100%;
+        justify-content: center;
     }
 }
 /* Responsive tasarım stilleri sonu */
