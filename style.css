@@ -1,22 +1,25 @@
 @import url("https://fonts.googleapis.com/css2?family=Electrolize&display=swap");
 
-/*! base css start  */
+/* Temel CSS stilleri başlangıcı */
 * {
   margin: 0;
+  box-sizing: border-box;
 }
 
 body {
   font-family: "Electrolize", sans-serif;
+  line-height: 1.6;
 }
 
-.container {
+.main-container {
   background-color: black;
   color: white;
+  min-height: 100vh;
 }
 
-/*! base css end  */
+/* Temel CSS stilleri sonu */
 
-/*! navbar start  */
+/* Üst navigasyon çubuğu stilleri başlangıcı */
 .navbar {
   background-color: black;
   height: 60px;
@@ -103,9 +106,9 @@ body {
   right: 1px;
   transition: .5s ease all;
 }
-/*! navbar end  */
+/* Üst navigasyon çubuğu stilleri sonu */
 
-/*! sidebar start  */
+/* Sol kenar çubuğu stilleri başlangıcı */
 .sidebar {
   background-color: black;
   color: white;
@@ -125,9 +128,9 @@ body {
   font-size: 20px;
   cursor: pointer;
 }
-/*! sidebar end  */
+/* Sol kenar çubuğu stilleri sonu */
 
-/*! featured content start  */
+/* Öne çıkan içerik stilleri başlangıcı */
 .content-wrapper {
   margin-left: 50px;
 }
@@ -173,9 +176,9 @@ body {
   background-color: rgb(145, 142, 142, 0.5);
   color: white;
 }
-/*! featured content end  */
+/* Öne çıkan içerik stilleri sonu */
 
-/*! filter start */
+/* Film türü filtreleme stilleri başlangıcı */
 .movie-list-filter {
   margin: 20px 0 20px 50px;
   padding: 20px;
@@ -187,9 +190,9 @@ body {
   padding: 7px 0;
   width: 125px;
 }
-/*! filter end */
+/* Film türü filtreleme stilleri sonu */
 
-/*! movie list start */
+/* Film listesi stilleri başlangıcı */
 .movie-list-container {
   margin-left: 70px;
 }
@@ -283,10 +286,10 @@ body {
 .arrow:hover {
   opacity: 1;
 }
-/*! movie list end */
+/* Film listesi stilleri sonu */
 
-/*! dark mode start  */
-.container.active {
+/* Karanlık/Aydınlık tema stilleri başlangıcı */
+.main-container.active {
   background-color: white;
 }
 
@@ -320,9 +323,9 @@ body {
     background-color: white;
     color: black;
 }
-/*! dark mode end  */
+/* Karanlık/Aydınlık tema stilleri sonu */
 
-/*! responsive start  */
+/* Responsive tasarım stilleri başlangıcı */
 @media only screen and (max-width: 800px){
     .menu-container{
         display: none;
@@ -345,4 +348,4 @@ body {
         padding: 0;
     }
 }
-/*! responsive end  */
+/* Responsive tasarım stilleri sonu */

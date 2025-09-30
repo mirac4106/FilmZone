@@ -1,23 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
   <head>
+    <!-- Sayfa karakter kodlaması ve meta bilgileri -->
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Film Sitesi</title>
+    <!-- Bootstrap Icons kütüphanesi - ikonlar için -->
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css"
     />
+    <!-- Özel CSS dosyası -->
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!--! navbar start  -->
+    <!-- Üst navigasyon çubuğu başlangıcı -->
     <div class="navbar">
       <div class="navbar-wrapper">
+        <!-- Logo bölümü -->
         <div class="logo-wrapper">
           <h1 class="logo">LOGO</h1>
         </div>
+        <!-- Ana menü navigasyonu -->
         <div class="menu-container">
           <ul class="menu-list">
             <li class="menu-list-item active">Ana Sayfa</li>
@@ -27,12 +32,14 @@
             <li class="menu-list-item">Popüler</li>
           </ul>
         </div>
+        <!-- Kullanıcı profili ve tema değiştirici -->
         <div class="profile-container">
           <img class="profile-picture" src="img/profile.jpg" alt="profil fotoğrafı" />
           <div class="profile-text-container">
             <span class="profile-text">Hesabım</span>
             <i class="bi bi-caret-down-fill"></i>
           </div>
+          <!-- Karanlık/Aydınlık tema değiştirici -->
           <div class="toggle">
             <i class="bi bi-moon-fill toggle-icon"></i>
             <i class="bi bi-brightness-high-fill toggle-icon"></i>
@@ -41,26 +48,28 @@
         </div>
       </div>
     </div>
-    <!--! navbar end  -->
+    <!-- Üst navigasyon çubuğu sonu -->
 
-    <!--! sidebar start  -->
+    <!-- Sol kenar çubuğu başlangıcı -->
     <div class="sidebar">
-      <i class="bi bi-search"></i>
-      <i class="bi bi-house-door-fill"></i>
-      <i class="bi bi-people-fill"></i>
-      <i class="bi bi-bookmarks-fill"></i>
-      <i class="bi bi-hourglass-top"></i>
-      <i class="bi bi-cart-fill"></i>
-      <i class="bi bi-gear-fill"></i>
+      <i class="bi bi-search"></i> <!-- Arama ikonu -->
+      <i class="bi bi-house-door-fill"></i> <!-- Ana sayfa ikonu -->
+      <i class="bi bi-people-fill"></i> <!-- Kullanıcılar ikonu -->
+      <i class="bi bi-bookmarks-fill"></i> <!-- Yer imleri ikonu -->
+      <i class="bi bi-hourglass-top"></i> <!-- Zamanlayıcı ikonu -->
+      <i class="bi bi-cart-fill"></i> <!-- Sepet ikonu -->
+      <i class="bi bi-gear-fill"></i> <!-- Ayarlar ikonu -->
     </div>
-    <!--! sidebar end  -->
+    <!-- Sol kenar çubuğu sonu -->
 
-    <!--! content start  -->
-    <div class="container">
-      <!-- featured content start -->
+    <!-- Ana içerik alanı başlangıcı -->
+    <div class="main-container">
+      <!-- Öne çıkan içerik bölümü -->
       <div class="content-wrapper">
         <div class="featured-content">
+          <!-- Ana film başlığı -->
           <img class="featured-title" src="img/spiderman-title.png" alt="SPIDER-MAN" />
+          <!-- Film açıklaması -->
           <p class="featured-desc">
             Lorem ipsum dolor, sit amet consectetur adipisicing elit. Soluta
             rerum excepturi animi. Amet eligendi provident nihil, modi, quas
@@ -69,6 +78,7 @@
             nesciunt voluptates voluptatum quisquam perspiciatis placeat
             voluptatibus velit, veniam debitis quos enim reiciendis ea nulla.
           </p>
+          <!-- Film aksiyon butonları -->
           <div class="featured-buttons">
             <button class="play-button">
               <i class="bi bi-play-circle"></i>
@@ -81,9 +91,9 @@
           </div>
         </div>
       </div>
-      <!-- featured content end -->
+      <!-- Öne çıkan içerik bölümü sonu -->
 
-      <!-- filter start -->
+      <!-- Film türü filtreleme bölümü -->
       <div class="movie-list-filter">
         <select>
           <option>Aksiyon</option>
@@ -93,85 +103,14 @@
           <option>Bilim Kurgu</option>
         </select>
       </div>
-      <!-- filter end -->
+      <!-- Film türü filtreleme bölümü sonu -->
 
-      <!-- movie list start -->
+      <!-- Film listesi başlangıcı - Popüler filmler -->
       <div class="movie-list-container">
         <h1 class="movie-list-title">Popüler</h1>
         <div class="movie-list-wrapper">
             <ul class="movie-list">
-                <li class="movie-item">
-                    <img class="movie-item-img" src="img/f1.jpg" alt="SPIDER-MAN">
-                    <div class="movie-item-info">
-                        <span class="movie-item-title">SPIDER-MAN</span>
-                        <div class="movie-item-buttons">
-                            <i class="bi bi-play-circle-fill"></i>
-                            <i class="bi bi-hand-thumbs-up-fill"></i>
-                            <i class="bi bi-hand-thumbs-down-fill"></i>
-                            <i class="bi bi-plus-circle-fill"></i>
-                        </div>
-                    </div>
-                </li>
-                <li class="movie-item">
-                    <img class="movie-item-img" src="img/f2.jpg" alt="HULK">
-                    <div class="movie-item-info">
-                        <span class="movie-item-title">HULK</span>
-                        <div class="movie-item-buttons">
-                            <i class="bi bi-play-circle-fill"></i>
-                            <i class="bi bi-hand-thumbs-up-fill"></i>
-                            <i class="bi bi-hand-thumbs-down-fill"></i>
-                            <i class="bi bi-plus-circle-fill"></i>
-                        </div>
-                    </div>
-                </li>
-                <li class="movie-item">
-                    <img class="movie-item-img" src="img/f3.jpg" alt="G.O.R.A">
-                    <div class="movie-item-info">
-                        <span class="movie-item-title">G.O.R.A</span>
-                        <div class="movie-item-buttons">
-                            <i class="bi bi-play-circle-fill"></i>
-                            <i class="bi bi-hand-thumbs-up-fill"></i>
-                            <i class="bi bi-hand-thumbs-down-fill"></i>
-                            <i class="bi bi-plus-circle-fill"></i>
-                        </div>
-                    </div>
-                </li>
-                <li class="movie-item">
-                    <img class="movie-item-img" src="img/f4.jpg" alt="DAREDEVIL">
-                    <div class="movie-item-info">
-                        <span class="movie-item-title">DAREDEVIL</span>
-                        <div class="movie-item-buttons">
-                            <i class="bi bi-play-circle-fill"></i>
-                            <i class="bi bi-hand-thumbs-up-fill"></i>
-                            <i class="bi bi-hand-thumbs-down-fill"></i>
-                            <i class="bi bi-plus-circle-fill"></i>
-                        </div>
-                    </div>
-                </li>
-                <li class="movie-item">
-                    <img class="movie-item-img" src="img/f5.jpg" alt="THE HOBBIT">
-                    <div class="movie-item-info">
-                        <span class="movie-item-title">THE HOBBIT</span>
-                        <div class="movie-item-buttons">
-                            <i class="bi bi-play-circle-fill"></i>
-                            <i class="bi bi-hand-thumbs-up-fill"></i>
-                            <i class="bi bi-hand-thumbs-down-fill"></i>
-                            <i class="bi bi-plus-circle-fill"></i>
-                        </div>
-                    </div>
-                </li>
-                <li class="movie-item">
-                    <img class="movie-item-img" src="img/f6.jpg" alt="A.R.O.G">
-                    <div class="movie-item-info">
-                        <span class="movie-item-title">A.R.O.G</span>
-                        <div class="movie-item-buttons">
-                            <i class="bi bi-play-circle-fill"></i>
-                            <i class="bi bi-hand-thumbs-up-fill"></i>
-                            <i class="bi bi-hand-thumbs-down-fill"></i>
-                            <i class="bi bi-plus-circle-fill"></i>
-                        </div>
-                    </div>
-                </li>
+                <!-- Film öğesi 1: DARK -->
                 <li class="movie-item">
                     <img class="movie-item-img" src="img/f7.jpg" alt="DARK">
                     <div class="movie-item-info">
@@ -184,18 +123,99 @@
                         </div>
                     </div>
                 </li>
+                <!-- Film öğesi 2: THE HOBBIT -->
+                <li class="movie-item">
+                    <img class="movie-item-img" src="img/f5.jpg" alt="THE HOBBIT">
+                    <div class="movie-item-info">
+                        <span class="movie-item-title">THE HOBBIT</span>
+                        <div class="movie-item-buttons">
+                            <i class="bi bi-play-circle-fill"></i>
+                            <i class="bi bi-hand-thumbs-up-fill"></i>
+                            <i class="bi bi-hand-thumbs-down-fill"></i>
+                            <i class="bi bi-plus-circle-fill"></i>
+                        </div>
+                    </div>
+                </li>
+                <!-- Film öğesi 3: A.R.O.G -->
+                <li class="movie-item">
+                    <img class="movie-item-img" src="img/f6.jpg" alt="A.R.O.G">
+                    <div class="movie-item-info">
+                        <span class="movie-item-title">A.R.O.G</span>
+                        <div class="movie-item-buttons">
+                            <i class="bi bi-play-circle-fill"></i>
+                            <i class="bi bi-hand-thumbs-up-fill"></i>
+                            <i class="bi bi-hand-thumbs-down-fill"></i>
+                            <i class="bi bi-plus-circle-fill"></i>
+                        </div>
+                    </div>
+                </li>
+                <!-- Film öğesi 4: SPIDER-MAN -->
+                <li class="movie-item">
+                    <img class="movie-item-img" src="img/f1.jpg" alt="SPIDER-MAN">
+                    <div class="movie-item-info">
+                        <span class="movie-item-title">SPIDER-MAN</span>
+                        <div class="movie-item-buttons">
+                            <i class="bi bi-play-circle-fill"></i>
+                            <i class="bi bi-hand-thumbs-up-fill"></i>
+                            <i class="bi bi-hand-thumbs-down-fill"></i>
+                            <i class="bi bi-plus-circle-fill"></i>
+                        </div>
+                    </div>
+                </li>
+                <!-- Film öğesi 5: G.O.R.A -->
+                <li class="movie-item">
+                    <img class="movie-item-img" src="img/f3.jpg" alt="G.O.R.A">
+                    <div class="movie-item-info">
+                        <span class="movie-item-title">G.O.R.A</span>
+                        <div class="movie-item-buttons">
+                            <i class="bi bi-play-circle-fill"></i>
+                            <i class="bi bi-hand-thumbs-up-fill"></i>
+                            <i class="bi bi-hand-thumbs-down-fill"></i>
+                            <i class="bi bi-plus-circle-fill"></i>
+                        </div>
+                    </div>
+                </li>
+                <!-- Film öğesi 6: DAREDEVIL -->
+                <li class="movie-item">
+                    <img class="movie-item-img" src="img/f4.jpg" alt="DAREDEVIL">
+                    <div class="movie-item-info">
+                        <span class="movie-item-title">DAREDEVIL</span>
+                        <div class="movie-item-buttons">
+                            <i class="bi bi-play-circle-fill"></i>
+                            <i class="bi bi-hand-thumbs-up-fill"></i>
+                            <i class="bi bi-hand-thumbs-down-fill"></i>
+                            <i class="bi bi-plus-circle-fill"></i>
+                        </div>
+                    </div>
+                </li>
+                <!-- Film öğesi 7: HULK -->
+                <li class="movie-item">
+                    <img class="movie-item-img" src="img/f2.jpg" alt="HULK">
+                    <div class="movie-item-info">
+                        <span class="movie-item-title">HULK</span>
+                        <div class="movie-item-buttons">
+                            <i class="bi bi-play-circle-fill"></i>
+                            <i class="bi bi-hand-thumbs-up-fill"></i>
+                            <i class="bi bi-hand-thumbs-down-fill"></i>
+                            <i class="bi bi-plus-circle-fill"></i>
+                        </div>
+                    </div>
+                </li>
             </ul>
+            <!-- Sağa kaydırma oku -->
             <i class="bi bi-chevron-right arrow"></i>
         </div>
       </div>
+      <!-- Film listesi - Gündemdekiler -->
       <div class="movie-list-container">
         <h1 class="movie-list-title">Gündemdekiler</h1>
         <div class="movie-list-wrapper">
           <ul class="movie-list">
+            <!-- Film öğesi 1: SPIDER-MAN -->
             <li class="movie-item">
-              <img class="movie-item-img" src="img/f6.jpg" alt="A.R.O.G" />
+              <img class="movie-item-img" src="img/f1.jpg" alt="SPIDER-MAN" />
               <div class="movie-item-info">
-                <span class="movie-item-title">A.R.O.G</span>
+                <span class="movie-item-title">SPIDER-MAN</span>
                 <div class="movie-item-buttons">
                   <i class="bi bi-play-circle-fill"></i>
                   <i class="bi bi-hand-thumbs-up-fill"></i>
@@ -204,6 +224,33 @@
                 </div>
               </div>
             </li>
+            <!-- Film öğesi 2: G.O.R.A -->
+            <li class="movie-item">
+              <img class="movie-item-img" src="img/f3.jpg" alt="G.O.R.A" />
+              <div class="movie-item-info">
+                <span class="movie-item-title">G.O.R.A</span>
+                <div class="movie-item-buttons">
+                  <i class="bi bi-play-circle-fill"></i>
+                  <i class="bi bi-hand-thumbs-up-fill"></i>
+                  <i class="bi bi-hand-thumbs-down-fill"></i>
+                  <i class="bi bi-plus-circle-fill"></i>
+                </div>
+              </div>
+            </li>
+            <!-- Film öğesi 3: DAREDEVIL -->
+            <li class="movie-item">
+              <img class="movie-item-img" src="img/f4.jpg" alt="DAREDEVIL" />
+              <div class="movie-item-info">
+                <span class="movie-item-title">DAREDEVIL</span>
+                <div class="movie-item-buttons">
+                  <i class="bi bi-play-circle-fill"></i>
+                  <i class="bi bi-hand-thumbs-up-fill"></i>
+                  <i class="bi bi-hand-thumbs-down-fill"></i>
+                  <i class="bi bi-plus-circle-fill"></i>
+                </div>
+              </div>
+            </li>
+            <!-- Film öğesi 4: DARK -->
             <li class="movie-item">
               <img class="movie-item-img" src="img/f7.jpg" alt="DARK" />
               <div class="movie-item-info">
@@ -216,6 +263,33 @@
                 </div>
               </div>
             </li>
+            <!-- Film öğesi 5: HULK -->
+            <li class="movie-item">
+              <img class="movie-item-img" src="img/f2.jpg" alt="HULK" />
+              <div class="movie-item-info">
+                <span class="movie-item-title">HULK</span>
+                <div class="movie-item-buttons">
+                  <i class="bi bi-play-circle-fill"></i>
+                  <i class="bi bi-hand-thumbs-up-fill"></i>
+                  <i class="bi bi-hand-thumbs-down-fill"></i>
+                  <i class="bi bi-plus-circle-fill"></i>
+                </div>
+              </div>
+            </li>
+            <!-- Film öğesi 6: A.R.O.G -->
+            <li class="movie-item">
+              <img class="movie-item-img" src="img/f6.jpg" alt="A.R.O.G" />
+              <div class="movie-item-info">
+                <span class="movie-item-title">A.R.O.G</span>
+                <div class="movie-item-buttons">
+                  <i class="bi bi-play-circle-fill"></i>
+                  <i class="bi bi-hand-thumbs-up-fill"></i>
+                  <i class="bi bi-hand-thumbs-down-fill"></i>
+                  <i class="bi bi-plus-circle-fill"></i>
+                </div>
+              </div>
+            </li>
+            <!-- Film öğesi 7: THE HOBBIT -->
             <li class="movie-item">
               <img class="movie-item-img" src="img/f5.jpg" alt="THE HOBBIT" />
               <div class="movie-item-info">
@@ -228,86 +302,17 @@
                 </div>
               </div>
             </li>
-            <li class="movie-item">
-              <img class="movie-item-img" src="img/f3.jpg" alt="G.O.R.A" />
-              <div class="movie-item-info">
-                <span class="movie-item-title">G.O.R.A</span>
-                <div class="movie-item-buttons">
-                  <i class="bi bi-play-circle-fill"></i>
-                  <i class="bi bi-hand-thumbs-up-fill"></i>
-                  <i class="bi bi-hand-thumbs-down-fill"></i>
-                  <i class="bi bi-plus-circle-fill"></i>
-                </div>
-              </div>
-            </li>
-            <li class="movie-item">
-              <img class="movie-item-img" src="img/f2.jpg" alt="HULK" />
-              <div class="movie-item-info">
-                <span class="movie-item-title">HULK</span>
-                <div class="movie-item-buttons">
-                  <i class="bi bi-play-circle-fill"></i>
-                  <i class="bi bi-hand-thumbs-up-fill"></i>
-                  <i class="bi bi-hand-thumbs-down-fill"></i>
-                  <i class="bi bi-plus-circle-fill"></i>
-                </div>
-              </div>
-            </li>
-            <li class="movie-item">
-              <img class="movie-item-img" src="img/f1.jpg" alt="SPIDER-MAN" />
-              <div class="movie-item-info">
-                <span class="movie-item-title">SPIDER-MAN</span>
-                <div class="movie-item-buttons">
-                  <i class="bi bi-play-circle-fill"></i>
-                  <i class="bi bi-hand-thumbs-up-fill"></i>
-                  <i class="bi bi-hand-thumbs-down-fill"></i>
-                  <i class="bi bi-plus-circle-fill"></i>
-                </div>
-              </div>
-            </li>
-            <li class="movie-item">
-              <img class="movie-item-img" src="img/f4.jpg" alt="DAREDEVIL" />
-              <div class="movie-item-info">
-                <span class="movie-item-title">DAREDEVIL</span>
-                <div class="movie-item-buttons">
-                  <i class="bi bi-play-circle-fill"></i>
-                  <i class="bi bi-hand-thumbs-up-fill"></i>
-                  <i class="bi bi-hand-thumbs-down-fill"></i>
-                  <i class="bi bi-plus-circle-fill"></i>
-                </div>
-              </div>
-            </li>
           </ul>
+          <!-- Sağa kaydırma oku -->
           <i class="bi bi-chevron-right arrow"></i>
         </div>
       </div>
+      <!-- Film listesi - Yeni Çıkanlar -->
       <div class="movie-list-container">
         <h1 class="movie-list-title">Yeni Çıkanlar</h1>
         <div class="movie-list-wrapper">
           <ul class="movie-list">
-            <li class="movie-item">
-              <img class="movie-item-img" src="img/f4.jpg" alt="DAREDEVIL" />
-              <div class="movie-item-info">
-                <span class="movie-item-title">DAREDEVIL</span>
-                <div class="movie-item-buttons">
-                  <i class="bi bi-play-circle-fill"></i>
-                  <i class="bi bi-hand-thumbs-up-fill"></i>
-                  <i class="bi bi-hand-thumbs-down-fill"></i>
-                  <i class="bi bi-plus-circle-fill"></i>
-                </div>
-              </div>
-            </li>
-            <li class="movie-item">
-              <img class="movie-item-img" src="img/f1.jpg" alt="SPIDER-MAN" />
-              <div class="movie-item-info">
-                <span class="movie-item-title">SPIDER-MAN</span>
-                <div class="movie-item-buttons">
-                  <i class="bi bi-play-circle-fill"></i>
-                  <i class="bi bi-hand-thumbs-up-fill"></i>
-                  <i class="bi bi-hand-thumbs-down-fill"></i>
-                  <i class="bi bi-plus-circle-fill"></i>
-                </div>
-              </div>
-            </li>
+            <!-- Film öğesi 1: HULK -->
             <li class="movie-item">
               <img class="movie-item-img" src="img/f2.jpg" alt="HULK" />
               <div class="movie-item-info">
@@ -320,42 +325,7 @@
                 </div>
               </div>
             </li>
-            <li class="movie-item">
-              <img class="movie-item-img" src="img/f3.jpg" alt="G.O.R.A" />
-              <div class="movie-item-info">
-                <span class="movie-item-title">G.O.R.A</span>
-                <div class="movie-item-buttons">
-                  <i class="bi bi-play-circle-fill"></i>
-                  <i class="bi bi-hand-thumbs-up-fill"></i>
-                  <i class="bi bi-hand-thumbs-down-fill"></i>
-                  <i class="bi bi-plus-circle-fill"></i>
-                </div>
-              </div>
-            </li>
-            <li class="movie-item">
-              <img class="movie-item-img" src="img/f6.jpg" alt="A.R.O.G" />
-              <div class="movie-item-info">
-                <span class="movie-item-title">A.R.O.G</span>
-                <div class="movie-item-buttons">
-                  <i class="bi bi-play-circle-fill"></i>
-                  <i class="bi bi-hand-thumbs-up-fill"></i>
-                  <i class="bi bi-hand-thumbs-down-fill"></i>
-                  <i class="bi bi-plus-circle-fill"></i>
-                </div>
-              </div>
-            </li>
-            <li class="movie-item">
-              <img class="movie-item-img" src="img/f5.jpg" alt="HOBBIT" />
-              <div class="movie-item-info">
-                <span class="movie-item-title">THE HOBBIT</span>
-                <div class="movie-item-buttons">
-                  <i class="bi bi-play-circle-fill"></i>
-                  <i class="bi bi-hand-thumbs-up-fill"></i>
-                  <i class="bi bi-hand-thumbs-down-fill"></i>
-                  <i class="bi bi-plus-circle-fill"></i>
-                </div>
-              </div>
-            </li>
+            <!-- Film öğesi 2: DARK -->
             <li class="movie-item">
               <img class="movie-item-img" src="img/f7.jpg" alt="DARK" />
               <div class="movie-item-info">
@@ -368,15 +338,81 @@
                 </div>
               </div>
             </li>
+            <!-- Film öğesi 3: A.R.O.G -->
+            <li class="movie-item">
+              <img class="movie-item-img" src="img/f6.jpg" alt="A.R.O.G" />
+              <div class="movie-item-info">
+                <span class="movie-item-title">A.R.O.G</span>
+                <div class="movie-item-buttons">
+                  <i class="bi bi-play-circle-fill"></i>
+                  <i class="bi bi-hand-thumbs-up-fill"></i>
+                  <i class="bi bi-hand-thumbs-down-fill"></i>
+                  <i class="bi bi-plus-circle-fill"></i>
+                </div>
+              </div>
+            </li>
+            <!-- Film öğesi 4: SPIDER-MAN -->
+            <li class="movie-item">
+              <img class="movie-item-img" src="img/f1.jpg" alt="SPIDER-MAN" />
+              <div class="movie-item-info">
+                <span class="movie-item-title">SPIDER-MAN</span>
+                <div class="movie-item-buttons">
+                  <i class="bi bi-play-circle-fill"></i>
+                  <i class="bi bi-hand-thumbs-up-fill"></i>
+                  <i class="bi bi-hand-thumbs-down-fill"></i>
+                  <i class="bi bi-plus-circle-fill"></i>
+                </div>
+              </div>
+            </li>
+            <!-- Film öğesi 5: THE HOBBIT -->
+            <li class="movie-item">
+              <img class="movie-item-img" src="img/f5.jpg" alt="HOBBIT" />
+              <div class="movie-item-info">
+                <span class="movie-item-title">THE HOBBIT</span>
+                <div class="movie-item-buttons">
+                  <i class="bi bi-play-circle-fill"></i>
+                  <i class="bi bi-hand-thumbs-up-fill"></i>
+                  <i class="bi bi-hand-thumbs-down-fill"></i>
+                  <i class="bi bi-plus-circle-fill"></i>
+                </div>
+              </div>
+            </li>
+            <!-- Film öğesi 6: G.O.R.A -->
+            <li class="movie-item">
+              <img class="movie-item-img" src="img/f3.jpg" alt="G.O.R.A" />
+              <div class="movie-item-info">
+                <span class="movie-item-title">G.O.R.A</span>
+                <div class="movie-item-buttons">
+                  <i class="bi bi-play-circle-fill"></i>
+                  <i class="bi bi-hand-thumbs-up-fill"></i>
+                  <i class="bi bi-hand-thumbs-down-fill"></i>
+                  <i class="bi bi-plus-circle-fill"></i>
+                </div>
+              </div>
+            </li>
+            <!-- Film öğesi 7: DAREDEVIL -->
+            <li class="movie-item">
+              <img class="movie-item-img" src="img/f4.jpg" alt="DAREDEVIL" />
+              <div class="movie-item-info">
+                <span class="movie-item-title">DAREDEVIL</span>
+                <div class="movie-item-buttons">
+                  <i class="bi bi-play-circle-fill"></i>
+                  <i class="bi bi-hand-thumbs-up-fill"></i>
+                  <i class="bi bi-hand-thumbs-down-fill"></i>
+                  <i class="bi bi-plus-circle-fill"></i>
+                </div>
+              </div>
+            </li>
           </ul>
+          <!-- Sağa kaydırma oku -->
           <i class="bi bi-chevron-right arrow"></i>
         </div>
       </div>
-      <!-- movie list end -->
+      <!-- Film listesi sonu -->
     </div>
-    <!--! content start  -->
+    <!-- Ana içerik alanı sonu -->
 
-
+    <!-- JavaScript dosyası -->
     <script src="script.js"></script>
   </body>
 </html>
